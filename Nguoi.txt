@@ -1,0 +1,2 @@
+KH|KH001|Phuong|0984383|kh biet|kh biet|kh bieet
+NV|NV001|Thinh|029384|khong biet|khong nho|khong quan tam|400.0|chu

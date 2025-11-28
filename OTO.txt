@@ -1,0 +1,3 @@
+SX|XE001|huracan|300.0|Lambo|2009|300|20
+SX|XE002|veneno|200.0|hihi|2009|300|49
+SX|XE005|aventador|300.0|lambor|2025|300|30
